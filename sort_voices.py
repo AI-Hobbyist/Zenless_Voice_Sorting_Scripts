@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import logging
 import os
 import re
 import struct
@@ -15,6 +16,7 @@ from pathlib import Path
 
 from tqdm import tqdm
 
+logger = logging.getLogger(__name__)
 progress = partial(tqdm, file=sys.stdout, dynamic_ncols=True)
 ROOT = Path(__file__).resolve().parent
 TOOLS = ROOT / "tools"
@@ -23,12 +25,22 @@ LANGUAGES = ("Cn", "En", "Jp", "Kr")
 BATCH = 256
 VARIABLE = re.compile(r"\{[^{}]+\}|%(?:\d+\$)?[sdif]|\$[A-Za-z_]\w*")
 MARKUP = re.compile(
-    r"</?(?:color|size|ruby|rt|i|b|u|s|br)(?:=[^>]*)?\s*/?>", re.IGNORECASE
+    r"</?(?:color|size|ruby|rt|i|b|u|s|strong|em|span|font)(?:[=\s][^>]*)?/?>",
+    re.IGNORECASE,
 )
+BREAK = re.compile(r"<br\s*/?>", re.IGNORECASE)
+RUBY = re.compile(r"<ruby(?:\s[^>]*)?>(.*?)</ruby\s*>", re.IGNORECASE | re.DOTALL)
+ANNOTATION = re.compile(r"<(rt|rp)(?:\s[^>]*)?>.*?</\1\s*>", re.IGNORECASE | re.DOTALL)
+
+
+def clean_text(text):
+    text = RUBY.sub(lambda match: ANNOTATION.sub("", match[1]).strip(), text)
+    text = ANNOTATION.sub("", text)
+    return MARKUP.sub("", BREAK.sub("\n", text))
 
 
 def category(text):
-    visible = MARKUP.sub("", text)
+    visible = clean_text(text)
     if VARIABLE.search(visible):
         return "带变量语音"
     if not any(ch.isalnum() for ch in visible):
@@ -191,22 +203,34 @@ def convert(task):
     return key
 
 
+def write_lab(key, original, target, temp):
+    text = clean_text(original)
+    lab = target.with_suffix(".lab")
+    staged = temp / (key + ".lab")
+    staged.write_bytes(text.encode("utf-8"))
+    staged.replace(lab)
+    if text != original:
+        logger.info(
+            "清理标签 ID=%s 文件=%s 原文=%r 清理后=%r", key, lab, original, text
+        )
+
+
 def organize(key, text, target, temp):
     flac = key + ".flac"
-    lab = key + ".lab"
-    (temp / lab).write_bytes(text.encode("utf-8"))
     target.parent.mkdir(parents=True, exist_ok=True)
     (temp / flac).replace(target.with_suffix(".flac"))
-    (temp / lab).replace(target.with_suffix(".lab"))
+    write_lab(key, text, target, temp)
 
 
 def export(folder, output, records, pool, lang, temp):
+    logger.info("%s 扫描 %s，索引 %d 条", lang, folder, len(records))
     found = plan(folder, records, lang)
     missing = sorted(records.keys() - found.keys())
     report = output / f"{lang}_missing.json"
     report.write_text(json.dumps(missing, indent=2) + "\n", encoding="utf8")
     jobs = []
     counts = Counter()
+    updated = 0
     used = set()
     for key in progress(sorted(found), desc=f"{lang} 核对输出", unit="条"):
         row = records[key]
@@ -224,15 +248,21 @@ def export(folder, output, records, pool, lang, temp):
         lab = target.with_suffix(".lab")
         if flac.is_file() and flac.stat().st_size > 42 and lab.is_file():
             with flac.open("rb") as stream:
-                if stream.read(4) == b"fLaC" and lab.read_bytes() == row["text"].encode(
-                    "utf8"
-                ):
-                    continue
+                if stream.read(4) == b"fLaC":
+                    existing = lab.read_bytes()
+                    if existing == clean_text(row["text"]).encode("utf8"):
+                        continue
+                    if existing == row["text"].encode("utf8"):
+                        write_lab(key, row["text"], target, temp)
+                        updated += 1
+                        continue
         jobs.append((key, row["text"], target))
-    print(
-        f"{lang} 匹配 {len(found)}，缺失 {len(missing)}，跳过 {len(found) - len(jobs)}，{dict(counts)}",
-        flush=True,
+    summary = (
+        f"{lang} 匹配 {len(found)}，缺失 {len(missing)}，跳过 {len(found) - len(jobs) - updated}，"
+        f"仅更新台本 {updated}，待转码 {len(jobs)}，{dict(counts)}"
     )
+    print(summary, flush=True)
+    logger.info(summary)
     if not jobs:
         return len(missing)
     options = {"total": len(jobs), "unit": "条"}
@@ -259,6 +289,9 @@ def export(folder, output, records, pool, lang, temp):
                 encoded.update()
                 organize(key, *pending[key], temp)
                 sorted_files.update()
+            logger.info(
+                "%s 解包、转码、整理完成 %d/%d", lang, first + len(batch), len(jobs)
+            )
     return len(missing)
 
 
@@ -321,6 +354,15 @@ def main():
     folders = inputs(parser, args.pck_dir.resolve(), args.lang)
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
+    log_path = output / "sort.log"
+    logging.basicConfig(
+        filename=log_path,
+        encoding="utf-8",
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(message)s",
+    )
+    print(f"日志 {log_path}", flush=True)
+    logger.info("开始整理 语言=%s 进程=%d FLAC=12", list(folders), args.jobs)
     missing = 0
     print(f"并行进程数 {args.jobs}，FLAC 压缩等级 12", flush=True)
     with (
@@ -329,7 +371,12 @@ def main():
     ):
         for lang, folder in folders.items():
             records = json.loads((ROOT / "Indexs" / f"{lang}.json").read_text("utf8"))
-            missing += export(folder, output, records, pool, lang, Path(work))
+            try:
+                missing += export(folder, output, records, pool, lang, Path(work))
+            except Exception:
+                logger.exception("%s 整理失败", lang)
+                raise
+    logger.info("整理完成，缺失 %d 条", missing)
     print(f"完成，当前 PCK 未包含 {missing} 条索引，详见 *_missing.json。")
 
 
