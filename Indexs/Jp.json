@@ -9774,6 +9774,11 @@
     "path": "VO_Galgame/Ver1_6/VO_Hugo/GalGame_Chapter060_Hugo_070_001.wem",
     "text": "これはこれは、我が秘蔵っ子の店長くんじゃないか。\n俺が残したささやかな秘密に、気づいてくれたようだな。"
   },
+  "0993ceb27642d020": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_006.wem",
+    "text": "まあ中にはバッテリーが残りわずかで、\n考えるのをやめてるだけのボンプもいるかもだけど…\nこのやり方なら、人間には感知できっこないのだ！"
+  },
   "099873234a32f03b": {
     "name": "猫又",
     "path": "VO_Accompany/Ver1_4/VO_Nekomiya/Accompany_Nekomiya_Event03_06.wem",
@@ -23588,6 +23593,11 @@
     "name": "般岳",
     "path": "VO_Galgame/Ver2_4/VO_Banyue/GalGame_Chapter150_Banyue_165_002.wem",
     "text": "…なにゆえ、アイスを…？"
+  },
+  "17a9dc797a92dcf3": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_001.wem",
+    "text": "ふーむふむ…論理コアを持たない「ラジコンボンプ」が、\nブーアストラム中に潜んでるのだ？\n貴様はそいつらを一網打尽にしたいと…"
   },
   "17a9f706f5872c2a": {
     "name": "哲",
@@ -88559,6 +88569,11 @@
     "path": "VO_Galgame/Ver2_5/VO_Wise/GalGame_Chapter160_Wise_190_006.wem",
     "text": "まあ、市長さんもああ言っていたことだ…\n今はかえって息抜きをするチャンスかもしれない。\n何もかも自分でやらないと、と思うんじゃなく、\n誰かを信じて任せることも大切なんだ。"
   },
+  "58972e91925a86dc": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_002.wem",
+    "text": "つまり、この天才ノルムーの出番なのだ？\nあれをこーして、あーすれば…これがあーなって、そうなるから…\nむむっ！受信装置を用意すれば、\nあとはアナウンスするだけでいいのだ！"
+  },
   "5897d8fc9815e893": {
     "name": "爱芮",
     "path": "VO_Galgame/Ver2_6/VO_Ariaidol/GalGame_Chapter170_Ariaidol_11700220_010.wem",
@@ -89773,6 +89788,11 @@
     "name": "哲",
     "path": "VO_Galgame/Ver2_5/VO_Wise/GalGame_Chapter160_Wise_070_011.wem",
     "text": "僕はただ、君のそばにいただけだ。\n瞬光が前に進みたいと決めたとき、\n独りではないと思えるようにしてあげたいんだ…\n僕なりの約束さ。"
+  },
+  "59c11aa33cdc84fe": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_004.wem",
+    "text": "受信したボンプがまともなやつなら、\nノルムーが指定した周波数帯に同調しようとするけど…"
   },
   "59c13ee98bf26ae8": {
     "name": "波可娜",
@@ -162639,6 +162659,11 @@
     "path": "VO_Galgame/Ver1_0/VO_Wise/GalGame_ReliabilityRina_Wise_201_013.wem",
     "text": "おっと…まずい。\nさっき、間違えて録画のボタンを押してしまったのか…？"
   },
+  "a345ac37181dad6b": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_009.wem",
+    "text": "そうそう、明日の朝は忘れずにパンケーキを持ってくるのだ…\nじゃないと装置は渡さないのだっ！"
+  },
   "a3464f67625065a8": {
     "name": "妮可",
     "path": "VO_Level/Ver1_4/VO_Nicole/Level_Chapter1_MRL3Re_Nicole_006.wem",
@@ -177949,6 +177974,11 @@
     "path": "VO_Galgame/Ver3_0/VO_Norma/GalGame_RAB_Norma_100000007_008.wem",
     "text": "って、こらー！ここが誰の縄張りだと思ってるのだ？\n綺麗なお手手のままで帰ろうったって、そうはいかないのだ！"
   },
+  "b2d33c99c0ef7287": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_005.wem",
+    "text": "論理コアを持たないボンプには処理できないから、\nシグナルをオウム返しするのが関の山！\n受信装置でそれを拾えば、「ボンプもどき」を\nあぶり出せるってスンポーなのだ！"
+  },
   "b2d40745cfe78501": {
     "name": "铃",
     "path": "VO_Chessboard/VO_Belle/Chessboard_Chapter0_SRL2_Belle_08.wem",
@@ -179083,6 +179113,11 @@
     "name": "尸鹫",
     "path": "VO_Galgame/Ver1_6/VO_Zoe/GalGame_ChapterTrigger_Zoe_070_003.wem",
     "text": "あたしのことは「ヴァルチャー」と呼びな。\nこの一連の事件の下手人として、\nとあるリストに沿ってターゲットを殺している…\n今やそのリストにはあんたの名前もあるよ、ライアー小隊の「カロン」。"
+  },
+  "b3fc28ab6b6fbda1": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_007.wem",
+    "text": "そうと決まれば急ピッチで作らないと。\n明日の朝には間に合わせてやるから、\nせいぜい感謝するといいのだ。"
   },
   "b3fcbd5f4602598a": {
     "name": "哲",
@@ -194923,6 +194958,11 @@
     "name": "医生",
     "path": "VO_Galgame/Ver1_4/VO_Doctor/GalGame_ReliabilityHarumasa_Doctor_402_003.wem",
     "text": "発作の頻度は？\n変わりありませんか？"
+  },
+  "c4154888b113d26d": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_003.wem",
+    "text": "その通り。ブーアストラム中のスピーカーで、なんでもいいから\n町内放送みたいなのを流すのだ。肝心なのは、そこに\nボンプだけが受信できる周波数でシグナルを仕込んどくことなのだ！"
   },
   "c4154c055effe86f": {
     "name": "照",
@@ -243873,6 +243913,11 @@
     "name": "哲",
     "path": "VO_Galgame/Ver1_7/VO_Wise/GalGame_SayItWithFlowers_Wise_210_005.wem",
     "text": "時間ができたら、改めて植木鉢を届けに来るよ。\n子犬たちの食器として使いたいなら、\n石で出来ているものがいいんじゃないかな？"
+  },
+  "f5403a3e1fde2b22": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_008.wem",
+    "text": "なんにも申し訳なくないのだ？\nボンプもどき捕獲ゲームなんて最高に楽しいのだ！"
   },
   "f540b91814e29e0a": {
     "name": "艾尔妲",

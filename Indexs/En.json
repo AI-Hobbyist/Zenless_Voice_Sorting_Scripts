@@ -6994,6 +6994,11 @@
     "path": "VO_Ongoing/Ver3_0/VO_StudentWise/OngoingLevel_Chapter210_StudentWise_112101071_001.wem",
     "text": "{F#Since everything's settled now, let's head back, Wise.}{M#Since everything's settled now, let's head back, Belle.}"
   },
+  "0685a0e2c78c2742": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_002.wem",
+    "text": "Ah, I'm on the case! Let's see... I just need to rig a receiver and send out a broadcast."
+  },
   "068623b4f25ae108": {
     "name": "伊芙琳",
     "path": "VO_Accompany/Ver1_5/VO_Evelyn/Accompany_Evelyn_Event05_04.wem",
@@ -13783,6 +13788,11 @@
     "name": "科洛",
     "path": "VO_Galgame/Ver3_0/VO_Crowe/GalGame_ActivityTeamTrialv28_Crowe_100000027_021.wem",
     "text": "Mr. President, why don't we share today's case files with our new partner?"
+  },
+  "0d2d12fa2ca1fb5f": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_007.wem",
+    "text": "Anyway, I'll put the receiver together tonight. It'll be ready by morning!"
   },
   "0d2e1bbd5b166cd3": {
     "name": "赛维里安",
@@ -38058,6 +38068,11 @@
     "name": "蕾米埃尔",
     "path": "VO_Galgame/Ver3_1/VO_Remielle/GalGame_Chapter220_Remielle_122000026_026.wem",
     "text": "After all... for us Void Hunters, our first and only duty was to suppress the Karma Core inside our weapons."
+  },
+  "24605f0c74dd7259": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_005.wem",
+    "text": "Bangboo without Logic Cores will fall behind. Then the receiver will filter out the off-frequency responses, and we'll trace them back to those \"Bangboo that aren't really Bangboo\"!"
   },
   "246102a017056c7e": {
     "name": "铃",
@@ -99439,6 +99454,11 @@
     "path": "VO_Galgame/Ver2_7/VO_Belle/GalGame_Chapter180_Belle_11800050_001.wem",
     "text": "Huh, Wise, is that the person you mentioned before, the one who was with Xiao'Zhao? How come she's participating in the competition?"
   },
+  "5fcd92d94bcc530b": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_003.wem",
+    "text": "Yep. We'll broadcast a message across Booastrum. The content doesn't really matter — the important part is slipping in a special-frequency signal that only Bangboo can pick up."
+  },
   "5fd2b47176dbe265": {
     "name": "哲",
     "path": "VO_Galgame/Ver1_6/VO_Wise/GalGame_PartnerPulchra_Wise_901_010.wem",
@@ -100633,6 +100653,11 @@
     "name": "哲",
     "path": "VO_Galgame/Ver3_0/VO_Wise/GalGame_PartnerVelina_Wise_105600002_003.wem",
     "text": "Hold on... Are you really stepping down? Don't tell me this is the one rumor that's actually true."
+  },
+  "60f7beeaf64ebe65": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_001.wem",
+    "text": "I see. So Bangboo puppets without Logic Cores are hiding in Booastrum, and you want to flush them all out at once."
   },
   "60f8116375764f1e": {
     "name": "哲",
@@ -109788,6 +109813,11 @@
     "name": "林德薇恩",
     "path": "VO_Galgame/Ver3_2/VO_LindveinTeenSunbringer/GalGame_Chapter230_LindveinTeenSunbringer_123000019_016.wem",
     "text": "You're about to say... the enemy of our enemy is our friend?"
+  },
+  "69dd95363a0a35fc": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_008.wem",
+    "text": "Don't mention it! Catching fake Bangboo sounds like a blast, and I never get tired when I'm having fun!"
   },
   "69e14a780d7183cd": {
     "name": "哲",
@@ -168879,6 +168909,11 @@
     "path": "VO_Galgame/Ver2_2/VO_Sarah/GalGame_Chapter130_Sarah_405_001.wem",
     "text": "The Overseer has fallen..."
   },
+  "a2a30514b83d54d8": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_004.wem",
+    "text": "Humans won't notice anything, but Bangboo will pick it up, process it immediately, and sync to the frequency I set."
+  },
   "a2a655a9fb2b90c7": {
     "name": "哲",
     "path": "VO_Level/Ver1_4/VO_Wise/Level_Chapter5_MRL1_Wise_053.wem",
@@ -190123,6 +190158,11 @@
     "name": "雨果",
     "path": "VO_Ongoing/Ver1_7/VO_Hugo/Ongoing_Chapter070_Hugo_110701042_001.wem",
     "text": "Faking my own death... Hope it's all worth the theatrics in the end."
+  },
+  "b7823103ab7455f6": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_006.wem",
+    "text": "It won't be perfectly accurate, of course. We might also pick up Bangboo that are simply too low on power to process anything."
   },
   "b785a093bef9866b": {
     "name": "卡芙卡",
@@ -221918,6 +221958,11 @@
     "name": "铃",
     "path": "VO_Galgame/Ver2_8/VO_Belle/GalGame_Chapter190_Belle_819011002_010.wem",
     "text": "(In other words, Public Security won't receive any updates about our actions from now on...)"
+  },
+  "d55baf2d58c3808d": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_009.wem",
+    "text": "Be sure to bring me a pancake tomorrow morning, okay?"
   },
   "d55c2dfa7ad07359": {
     "name": "星见雅",

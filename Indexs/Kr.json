@@ -45989,6 +45989,11 @@
     "path": "VO_Galgame/Ver2_4/VO_Wise/GalGame_Chapter150_Wise_400_003.wem",
     "text": "알겠어. 이아스도 그쪽에 가서 기다리고 있을 거야. 반악 씨랑 다이아린 쪽엔 내가 연락할게"
   },
+  "2b799523da03c95e": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_002.wem",
+    "text": "알겠어, 그럼 내가 나서야겠네! 어디 보자… 수신 장치 하나 만들고, 방송을 한 번 내보내면 되겠다"
+  },
   "2b81afcf715d8c6b": {
     "name": "哲",
     "path": "VO_Galgame/Ver2_2/VO_Wise/GalGame_Chapter130_Wise_090_003.wem",
@@ -64643,6 +64648,11 @@
     "name": "铃",
     "path": "VO_Galgame/Ver3_1/VO_StudentBelle/GalGame_Chapter220_StudentBelle_122000002_012.wem",
     "text": "잠깐만요, 뭔가 소름이 돋는데요… 엄청 무서운 일이라도 일어나는 건 아니겠죠?"
+  },
+  "3cf5f2eae1378619": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_009.wem",
+    "text": "내일 아침에 올 때 와플~"
   },
   "3cf6d7c251d29177": {
     "name": "莎拉",
@@ -109809,6 +109819,11 @@
     "path": "VO_Chessboard/Ver1_1/VO_Qingyi/Chessboard_Companion_QingYi1_Qingyi_194.wem",
     "text": "사뿐사뿐 거니는 보법인 능파미보를 알다니, 제법인걸"
   },
+  "67db25025b47d74a": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_006.wem",
+    "text": "물론 100% 정확하다고 보장은 못 해. 배터리가 바닥이라 사고하기 귀찮아하는 「Bangboo」가 걸릴 수도 있거든"
+  },
   "67dd49de1dbc6a38": {
     "name": "辛味",
     "path": "VO_Galgame/Ver2_7/VO_Spicy/GalGame_HotPot_Spicy_10163005_001.wem",
@@ -133849,6 +133864,11 @@
     "path": "VO_Cinema/Ver2_6/VO_YiXuan/OngoingCinema_Cinema_YiXuan_610030056_001.wem",
     "text": "손을 잡는 것도 좋지… 마음속의 온기를 느끼면 두려움과 잡념을 떨쳐낼 수 있을 거야"
   },
+  "7f0e2914a382d3bc": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_004.wem",
+    "text": "그럼, 인간은 이상함을 못 느낄 거고, 「Bangboo」들은 빠르게 사고 피드백을 진행해서 내가 지정한 주파수 대역에 동기화할 거야"
+  },
   "7f0e56819b6f9e3b": {
     "name": "铃",
     "path": "VO_Galgame/Ver3_0/VO_StudentBelle/GalGame_Chapter210_StudentBelle_121000253_004.wem",
@@ -144473,6 +144493,11 @@
     "name": "铃",
     "path": "VO_Galgame/Ver3_2/VO_StudentBelle/GalGame_Chapter230_StudentBelle_123000006_006.wem",
     "text": "그러니까… 누군가가 경유지에 있던 포르셀로이를 훔쳐 갔다는 건가요?"
+  },
+  "891ba32c0b7bde01": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_001.wem",
+    "text": "이해했어, 로직 코어가 없는 꼭두각시 「Bangboo」가 부아스트럼에 숨어 있는데, 한꺼번에 찾아내고 싶다는 거지?"
   },
   "891c0363457d7c37": {
     "name": "诺姆",
@@ -196849,6 +196874,11 @@
     "path": "VO_Ongoing/Ver2_7/VO_Pulchra/OngoingLevel_Ride_Pulchra_620046011_002.wem",
     "text": "버니스, 조심 좀 해! 이러다 우리 전리품까지 태워먹을라"
   },
+  "bb3898f324976898": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_008.wem",
+    "text": "맡겨줘! 가짜 「Bangboo」 잡기라니 엄청 재밌겠다. 사람은 재밌는 일을 할 때 피곤함을 모르는 법이지!"
+  },
   "bb399726e593ef75": {
     "name": "铃",
     "path": "VO_Galgame/VO_Belle/Galgame_ReliabilityAnbi_Belle_023.wem",
@@ -228554,6 +228584,11 @@
     "path": "VO_Galgame/Ver2_4/VO_Wise/GalGame_ShunguangEvent_Wise_402_002.wem",
     "text": "음… 비록 하늘을 날거나, 물에서 살 수는 없지만… 우린 다른 방법으로 그 일들을 실현할 수 있잖아"
   },
+  "d949371cd2160d67": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_003.wem",
+    "text": "응, 부아스트럼의 모든 시민한테 방송을 하나 내보낼 거야. 내용은 딱히 상관없어. 중요한 건 「Bangboo」만 수신할 수 있는 특수한 주파수 신호를 넣는 거니까"
+  },
   "d9496e1ba21dfc9f": {
     "name": "南宫羽",
     "path": "VO_Galgame/Ver2_6/VO_NangongYu/GalGame_Chapter170_NangongYu_11700050_006.wem",
@@ -245574,6 +245609,11 @@
     "path": "VO_Galgame/Ver2_4/VO_Sarah/GalGame_Chapter150_Sarah_480_013.wem",
     "text": "그렇지 않으면—— 모든 노력이 물거품이 될 테니까"
   },
+  "e96256fa17ba2153": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_007.wem",
+    "text": "아무튼 오늘 밤부터 만들기 시작하면, 내일 아침엔 끝낼 수 있어!"
+  },
   "e9635af02e8e941c": {
     "name": "铃",
     "path": "VO_Level/Ver2_4/VO_Belle/OngoingLevel_Chapter150_Belle_111532020_001.wem",
@@ -250063,6 +250103,11 @@
     "name": "林德薇恩",
     "path": "VO_Galgame/Ver3_2/VO_LindveinTeenSunbringer/GalGame_Chapter230_LindveinTeenSunbringer_123000020_010.wem",
     "text": "하하하, 뭘 그렇게 놀라, 클라렛! 할 말 있으면, 우리 나중에 하자!"
+  },
+  "edf2430bc51f484d": {
+    "name": "诺姆",
+    "path": "VO_Galgame/Ver3_3/VO_Norma/GalGame_ActivityDetectiveV3_Norma_111600011_005.wem",
+    "text": "여기서 로직 코어가 없는 「Bangboo」는 당연히 사고 흐름이 뒤처질 테고, 이때 수신 장치로 주파수가 다른 피드백 신호를 필터링하면, 그 「『Bangboo』가 아닌 『Bangboo』」들을 역추적할 수 있어!"
   },
   "edf32d4cedc74ebc": {
     "name": "耀嘉音",
