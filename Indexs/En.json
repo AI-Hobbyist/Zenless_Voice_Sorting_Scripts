@@ -54709,6 +54709,11 @@
     "path": "VO_Accompany/Ver1_6/VO_Trigger/Accompany_Trigger_Event05_09.wem",
     "text": "I'm not sure if I can achieve such a wish—"
   },
+  "34481318dc64c4c4": {
+    "name": "多萝西",
+    "path": "VO_Ongoing/Ver2_8/VO_Sailorbangboo/OngoingMainCity_OperationSaveBootopia_Sailorbangboo_620049090_001.wem",
+    "text": "Ehn-ne~ (Use bombs to blow up all obstacles~)"
+  },
   "3448c4643deaa27e": {
     "name": "铃",
     "path": "VO_Galgame/Ver2_5/VO_Belle/GalGame_Chapter160_Belle_150_003.wem",
@@ -64728,6 +64733,11 @@
     "name": "诺姆",
     "path": "VO_Galgame/Ver3_0/VO_Norma/GalGame_RAB_Norma_100000020_010.wem",
     "text": "...Hmph, obviously, it's because my little Bangboo are just that silly and childish."
+  },
+  "3dd9fed771b6ac6e": {
+    "name": "多萝西",
+    "path": "VO_Ongoing/Ver2_8/VO_Sailorbangboo/OngoingMainCity_OperationSaveBootopia_Sailorbangboo_620049089_001.wem",
+    "text": "Ehn-ne~ (Let's go to the port first. Over here~)"
   },
   "3ddca7a5b466c8eb": {
     "name": "塞西莉亚",
