@@ -1,1 +1,49 @@
-# ZenlessZoneZero_Voice_Sorting_Scripts
+﻿# 绝区零语音整理
+
+`sort_voices.py` 读取本仓库的 `Indexs` 和指定的 PCK，导出按语言、角色或 NPC 分组的 FLAC 与同名 UTF-8 台本。无需 BLK、TextMap 或索引生成工程。
+
+## 准备环境
+
+使用 Windows、Python 3.10 或更高版本。在脚本所在目录安装进度条依赖，并将 `vgmstream-cli.exe`、配套 DLL 和 `ffmpeg.exe` 放入同级的 `tools` 目录。外部工具需自行提供。
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+## 用法
+
+直接指定存放 PCK 的中文文件夹，使用 8 个进程。
+
+```powershell
+python .\sort_voices.py --pck-dir "D:\Game\ZenlessZoneZero_Data\StreamingAssets\Audio\Windows\Full\Cn" --lang Cn --output "D:\ZZZ_Voices" -j 8
+```
+
+从包含 `ZenlessZoneZero_Data` 的根目录导出多种语言。也可以直接指定包含语言子目录的 `Full`。
+
+```powershell
+python .\sort_voices.py --pck-dir "D:\Game" --lang Cn En Jp Kr -o "D:\ZZZ_Voices"
+```
+
+| 参数 | 说明 |
+|---|---|
+| `--pck-dir` | 必填。仅使用同一版本的 PCK。自定义名称的单语言文件夹需显式指定一种语言。 |
+| `--lang` | 支持 Cn、En、Jp、Kr 或 zh-cn、en-us、ja-jp、ko-kr，以空格分隔。省略时自动发现语言目录。 |
+| `--output`、`-o` | 必填。不同游戏版本使用不同输出目录。 |
+| `--jobs`、`-j` | 正整数，默认为 Python 报告的逻辑 CPU 数，脚本不设上限。解码器和编码器也会占用系统资源。 |
+
+## 输出规则
+
+- 普通台词写到 `输出目录/Cn/角色名/索引ID.flac` 和同名 `.lab`。文件名采用索引 ID，避免同名台词互相覆盖。
+- 含 `{M#…}`、`{F#…}`、`{scenevar(CCode)}` 等变量时，放入角色目录下的 `带变量语音`。变量优先。
+- 忽略排版标签后只含标点、符号或空白的台词放入 `其他语音`。数字和文字均视作正文。分类不会改写台本。
+- 扫描 PCK 和内嵌 BNK，核对已有输出，然后每批最多 256 条，多进程提取 WEM、解码并以 FLAC 等级 12 编码，完成一条就整理一条。各阶段显示 tqdm 进度、速度和剩余时间。
+- 同一输出目录再次执行时，已有 FLAC 文件头和大小通过基本检查且同名台本完全一致的条目会跳过。此检查不校验整个音频。临时文件放在输出目录，正常结束自动清理。
+- 每种语言的缺失 ID 写入 `语言_missing.json`。仅提供部分包时只导出匹配的记录。3.4 实包核对结果如下。
+
+| 语言 | 索引条数 | 可定位 | 缺失 |
+|---|---:|---:|---:|
+| Cn | 54,139 | 54,139 | 0 |
+| En | 53,623 | 53,622 | 1 |
+| Jp | 51,177 | 51,176 | 1 |
+| Kr | 54,071 | 54,040 | 31 |
+| 合计 | 213,010 | 212,977 | 33 |
