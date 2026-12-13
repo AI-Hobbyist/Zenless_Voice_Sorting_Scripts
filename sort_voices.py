@@ -191,13 +191,13 @@ def convert(task):
     return key
 
 
-def organize(key, text, dest, temp):
+def organize(key, text, target, temp):
     flac = key + ".flac"
     lab = key + ".lab"
     (temp / lab).write_bytes(text.encode("utf-8"))
-    dest.mkdir(parents=True, exist_ok=True)
-    (temp / flac).replace(dest / flac)
-    (temp / lab).replace(dest / lab)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    (temp / flac).replace(target.with_suffix(".flac"))
+    (temp / lab).replace(target.with_suffix(".lab"))
 
 
 def export(folder, output, records, pool, lang, temp):
@@ -207,20 +207,28 @@ def export(folder, output, records, pool, lang, temp):
     report.write_text(json.dumps(missing, indent=2) + "\n", encoding="utf8")
     jobs = []
     counts = Counter()
-    for key in progress(found, desc=f"{lang} 核对输出", unit="条"):
+    used = set()
+    for key in progress(sorted(found), desc=f"{lang} 核对输出", unit="条"):
         row = records[key]
         group = category(row["text"])
         dest = output / lang / safe_name(row["name"]) / group
         counts[group or "普通语音"] += 1
-        flac = dest / (key + ".flac")
-        lab = dest / (key + ".lab")
+        stem = safe_name(Path(row["path"]).stem)
+        target = dest / (stem + ".wem")
+        if target in used:
+            target = dest / f"{stem}__{key}.wem"
+            if target in used:
+                raise ValueError(f"Duplicate output name: {target}")
+        used.add(target)
+        flac = target.with_suffix(".flac")
+        lab = target.with_suffix(".lab")
         if flac.is_file() and flac.stat().st_size > 42 and lab.is_file():
             with flac.open("rb") as stream:
                 if stream.read(4) == b"fLaC" and lab.read_bytes() == row["text"].encode(
                     "utf8"
                 ):
                     continue
-        jobs.append((key, row["text"], dest))
+        jobs.append((key, row["text"], target))
     print(
         f"{lang} 匹配 {len(found)}，缺失 {len(missing)}，跳过 {len(found) - len(jobs)}，{dict(counts)}",
         flush=True,
@@ -246,7 +254,7 @@ def export(folder, output, records, pool, lang, temp):
             )
             for n in pool.imap_unordered(extract, tasks):
                 extracted.update(n)
-            pending = {key: (text, dest) for key, text, dest in batch}
+            pending = {key: (text, target) for key, text, target in batch}
             for key in pool.imap_unordered(convert, ((k, temp) for k in pending)):
                 encoded.update()
                 organize(key, *pending[key], temp)
