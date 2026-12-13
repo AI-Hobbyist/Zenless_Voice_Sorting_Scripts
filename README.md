@@ -1,10 +1,10 @@
-﻿# 绝区零语音整理
+# 绝区零语音整理
 
 `sort_voices.py` 读取本仓库的 `Indexs` 和指定的 PCK，导出按语言、角色或 NPC 分组的 FLAC 与同名 UTF-8 台本。无需 BLK、TextMap 或索引生成工程。
 
 ## 准备环境
 
-使用 Windows、Python 3.10 或更高版本。在脚本所在目录安装进度条依赖，并将 `vgmstream-cli.exe`、配套 DLL 和 `ffmpeg.exe` 放入同级的 `tools` 目录。外部工具需自行提供。
+使用 Windows、Python 3.10 或更高版本。在脚本所在目录安装进度条依赖。仓库的 `tools` 目录已包含 `vgmstream-cli.exe`、配套 DLL、`ffmpeg.exe` 和其他音频工具。此脚本只调用前述两个可执行文件。
 
 ```powershell
 python -m pip install -r requirements.txt
