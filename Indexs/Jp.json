@@ -177344,6 +177344,11 @@
     "path": "VO_Galgame/Ver2_8/VO_Orchidea/GalGame_Chapter190_Orchidea_819011007_001.wem",
     "text": "確かにその女性は、うちにいらっしゃいましたよ。\nですが、おかしな様子は特になかったですね…\nウィザーブルームをひと束、買っていかれただけです。"
   },
+  "b12a24d4c1fefa33": {
+    "name": "哲",
+    "path": "VO_Ongoing/Ver2_4/VO_Wise/OngoingLevel_Chapter150_Wise_111522005_001.wem",
+    "text": "{M#あそこに制御装置がある！}{F#あっちに制御装置があるよ！}"
+  },
   "b12a7de9126b74a2": {
     "name": "哲",
     "path": "VO_Galgame/Ver1_0/VO_Wise/GalGame_ReliabilityZhuYuan_Wise_305_003.wem",

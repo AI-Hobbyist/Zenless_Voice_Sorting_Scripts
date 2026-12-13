@@ -3154,6 +3154,11 @@
     "path": "VO_Galgame/Ver2_1/VO_Yuzuha/GalGame_Chapter120_Yuzuha_325_007.wem",
     "text": "제 친구들을 얌전히 놓아주신다면 당신이 손해를 본 부분은 제가 다 메꿔드릴게요. 저에게 그럴만한 힘이 있는 거 아시잖아요"
   },
+  "02dfb4c4c58f3115": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611009_001.wem",
+    "text": "으… 사람이 너무 많잖아, 좀 가까이 좀 와!"
+  },
   "02e10368689a8afa": {
     "name": "叶瞬光",
     "path": "VO_Galgame/Ver2_4/VO_YeShunguang/GalGame_Chapter150_YeShunguang_035_009.wem",
@@ -7028,6 +7033,11 @@
     "name": "伊埃斯",
     "path": "VO_Ongoing/Ver2_8/VO_Eous/OngoingMainCity_OperationSaveBootopia_Eous_620049110_001.wem",
     "text": "웅나!(식은 죽 먹기지~)"
+  },
+  "067cbdda388445cc": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621008_001.wem",
+    "text": "길을 잃어도, 전 책임지지 않아요"
   },
   "067d73f753946655": {
     "name": "铃",
@@ -31869,6 +31879,11 @@
     "path": "VO_Galgame/Ver3_0/VO_StudentWise/GalGame_Chapter210_StudentWise_121000250_002.wem",
     "text": "그럼 저희가 가면 되겠네요"
   },
+  "1dc9e3d4d431fc4b": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621014_001.wem",
+    "text": "잘 따라오실 거죠? 그렇죠?"
+  },
   "1dca763e75887c19": {
     "name": "林德薇恩",
     "path": "VO_Galgame/Ver3_2/VO_LindveinTeenSunbringer/GalGame_Chapter230_LindveinTeenSunbringer_123000026_020.wem",
@@ -33799,6 +33814,11 @@
     "path": "VO_Galgame/Ver1_1/VO_Wise/GalGame_ChapterQingYi_Wise_050_015.wem",
     "text": "Fairy, 승부욕은 넣어 두고, 신버전과 구버전 「Bangboo」의 구체적인 외관상 차이점을 찾아줘"
   },
+  "1f8540af82dd80bd": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611006_002.wem",
+    "text": "…흥, 볼려면 보든가, 이 몸은 하나~ 도 신경 안 쓰니까!"
+  },
   "1f864d4c39853163": {
     "name": "哲",
     "path": "VO_Level/Ver1_4/VO_BombWise/Level_Chapter1_MRL1Re_BombWise_001.wem",
@@ -34683,6 +34703,11 @@
     "name": "哲",
     "path": "VO_Galgame/Ver1_2/VO_Wise/GalGame_ActivityOverlord_Wise_206_005.wem",
     "text": "「치즈토피아」에서 식사하는 게 그 정도로 심각한 잘못인 건가요!?"
+  },
+  "20532e54e11f5ac0": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611003_002.wem",
+    "text": "크흠, 내 말은… 누가 같이 있으니까 심심하진 않다고!"
   },
   "2053d35ebf2d1ced": {
     "name": "铃",
@@ -42859,6 +42884,11 @@
     "path": "VO_Ongoing/Ver3_1/VO_Belle/OngoingLevel_ZenkovS1_Belle_123101049_001.wem",
     "text": "빨리 마지막 결정을 처리하자! 조금만 더 버텨, 이아스!"
   },
+  "287123ecacd9d970": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621004_001.wem",
+    "text": "야근으로 인한 피로 지수가 75% 감소했어요"
+  },
   "2874197277b4abad": {
     "name": "朱鸢",
     "path": "VO_Level/Ver1_0/VO_ZhuYuan/Level_Chapter2_5_MRL1_ZhuYuan_003.wem",
@@ -45568,6 +45598,11 @@
     "name": "哲",
     "path": "VO_Level/Ver2_5/VO_Wise/OngoingLevel_TheDivineMaze_Wise_620022018_001.wem",
     "text": "{M#조금 전에 츠키시로 씨가 이 앞의 공간 균열을 통과했어요}{F#조금 전에 야나기 씨가 이 앞의 공간 균열을 통과했어요}"
+  },
+  "2ad7cf65264cdeee": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611002_001.wem",
+    "text": "너 설마 록시처럼 빈혈 체질이야? 잠깐 좀 쉴래?"
   },
   "2ad9af7f937d39fe": {
     "name": "尸鹫",
@@ -60299,6 +60334,11 @@
     "path": "VO_Galgame/VO_Betty/Galgame_ChapterLisa_Betty_005.wem",
     "text": "이제서야 칭찬하다니, 너무 늦었다고 생각하지 않아?"
   },
+  "389244df6035e996": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621002_001.wem",
+    "text": "{F#설마, 벨도 수면 부족 증상을 겪고 있나요?}{M#설마, 와이즈도 수면 부족 증상을 겪고 있나요?}"
+  },
   "38930dd9cc7411b5": {
     "name": "仪玄",
     "path": "VO_Level/Ver2_0/VO_YiXuan/OngoingLevel_Chapter110_YiXuan_110809089_001.wem",
@@ -69414,6 +69454,11 @@
     "path": "VO_Galgame/Ver2_8/VO_Belle/GalGame_Chapter190_Belle_819311005_001.wem",
     "text": "어… 뭔가 혼란 속에서 급하게 찍은 것 같은데, 이건… 도망 중인 건가?"
   },
+  "40fff7bc4a7831fe": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611011_001.wem",
+    "text": "흥, 이 몸을 너무 기다리게 하지 않는 게 좋을 거야"
+  },
   "410026b0ddd47a68": {
     "name": "铃",
     "path": "VO_Level/Ver2_6/VO_Belle/OngoingLevel_Chapter170_Belle_111701016_002.wem",
@@ -74888,6 +74933,11 @@
     "name": "哲",
     "path": "VO_Galgame/Ver2_7/VO_Wise/GalGame_HotPot_Wise_10163003_002.wem",
     "text": "아… 딱지부가… 그런…"
+  },
+  "46083dfed00e84bf": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621010_001.wem",
+    "text": "사람을 상대하는 건 참 번거로워요, 그렇죠?"
   },
   "460a54ee911ac760": {
     "name": "哲",
@@ -84904,6 +84954,11 @@
     "path": "VO_Level/VO_Belle/Level_Companion_Longinus3_Belle_03.wem",
     "text": "마지막 거는 괜찮은 거 아냐…"
   },
+  "4fccede1d5902fe5": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621012_001.wem",
+    "text": "벌써 당신이 그리워지네요, 진심으로요"
+  },
   "4fcd68247ac6bcf4": {
     "name": "诺姆",
     "path": "VO_Ongoing/Ver3_0/VO_Norma/OngoingLevel_Chapter210_Norma_112101640_001.wem",
@@ -86633,6 +86688,11 @@
     "name": "铃",
     "path": "VO_Galgame/Ver1_2/VO_Belle/GalGame_ReliabilityLucy_Belle_902_004.wem",
     "text": "원래의 삶이 견디기 힘들었나요?"
+  },
+  "519cfddfdfe06fad": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621009_001.wem",
+    "text": "이렇게 막 나가는 분인 줄 몰랐네요"
   },
   "519cfe1849610a22": {
     "name": "哲",
@@ -103774,6 +103834,11 @@
     "path": "VO_Level/Ver1_5/VO_UnknownDeveloper/Level_Activity_ActivityPaleland_UnknownDeveloper_024.wem",
     "text": "와라, 왕이여! 방패는 버리고 붙어보는 거야!"
   },
+  "61953c34593f0601": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621005_001.wem",
+    "text": "당신은 당신이 절 보고 있다는 걸 제가 안다는 걸 아세요?"
+  },
   "61954a45154fbf90": {
     "name": "伊卡罗",
     "path": "VO_Level/Ver2_4/VO_Eous/OngoingLevel_MegaRobot_Chapter2_Eous_892000025_001.wem",
@@ -108308,6 +108373,11 @@
     "name": "铃",
     "path": "VO_Galgame/Ver1_0/VO_Belle/GalGame_ChapterRina_Belle_030_005.wem",
     "text": "완전 의외예요!"
+  },
+  "65bf68865f30fd1c": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611013_001.wem",
+    "text": "내가 정하라고? 정말 어쩔 수 없다니까——아, 알았다고, 그렇게까지 칭찬 안 해도 돼"
   },
   "65c0b4be06b0e8ed": {
     "name": "哲",
@@ -145989,6 +146059,11 @@
     "path": "VO_Galgame/Ver2_2/VO_Belle/GalGame_Chapter130_Belle_270_003.wem",
     "text": "오볼로스 소대가 상당히 곤란해졌네요… 「도깨비불」 대장, 꼭 이렇게까지 해야 했을까요?"
   },
+  "89b67ce848bface8": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611004_001.wem",
+    "text": "걷다 힘들면 그냥 말해, 안 비웃을 거니까"
+  },
   "89b6bfd575210417": {
     "name": "照",
     "path": "VO_Galgame/Ver2_5/VO_Zhao/GalGame_Chapter160_Zhao_300_001.wem",
@@ -163184,6 +163259,11 @@
     "path": "VO_Level/Ver2_5/VO_Belle/OngoingLevel_TheDivineMaze_Belle_620022060_001.wem",
     "text": "{M#이곳의 미아즈마는 좀 이상하니까 다들 조심하세요!}{F#이곳의 미아즈마는 좀 이상하니 다들 조심하세요!}"
   },
+  "9a46a7f242b0b3ad": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611001_001.wem",
+    "text": "야 너, 이 몸이랑 있는 게 그렇게 지루해?"
+  },
   "9a471a531d5713f3": {
     "name": "哲",
     "path": "VO_Galgame/Ver3_4/VO_StudentWise/GalGame_Chapter250_StudentWise_125000013_006.wem",
@@ -178289,6 +178369,11 @@
     "path": "VO_Chessboard/Ver1_1/VO_Wise/Chessboard_Companion_QingYi1_Wise_219.wem",
     "text": "보아하니 찌릿부에게 맞아 기절했다가 깨어난 다음에 이곳으로 도망온 것 같아"
   },
+  "a882735168fa95a2": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621006_001.wem",
+    "text": "계속 쳐다보셔도 얼굴 붉히진 않을 거예요"
+  },
   "a882e8bfb7d77c60": {
     "name": "艾尔妲",
     "path": "VO_Galgame/Ver3_4/VO_AdultSunbringer/GalGame_Chapter250_AdultSunbringer_125000059_018.wem",
@@ -178583,6 +178668,11 @@
     "name": "艾莲",
     "path": "VO_Level/Ver1_6/VO_Ellen/Ongoing_Chapter060_Ellen_110651008_001.wem",
     "text": "아, 알았다"
+  },
+  "a8d672e82c822ff9": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621002_002.wem",
+    "text": "{F#설마, 벨도 수면 부족 증상을 겪고 있나요?}{M#설마, 와이즈도 수면 부족 증상을 겪고 있나요?}"
   },
   "a8d79c404da6b03d": {
     "name": "叶瞬光",
@@ -185303,6 +185393,11 @@
     "name": "哲",
     "path": "VO_Galgame/VO_Wise/Galgame_ReliabilityLonginus_Wise_027.wem",
     "text": "정말 다 먹었네요… 게다가 고추 하나 남기지 않고…"
+  },
+  "af65613565381c53": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611007_001.wem",
+    "text": "왜 그렇게 빨리 걸어, 나란히 걸으면 더 좋잖아?"
   },
   "af65badedf897558": {
     "name": "哲",
@@ -196934,6 +197029,11 @@
     "path": "VO_Galgame/Ver2_8/VO_Cissia/GalGame_Chapter190_Cissia_819211006_007.wem",
     "text": "내 말이, 그러니까 그건 분명 허풍이야! 로프꾼, 너도 그런 나쁜 여자한테 속지 마!"
   },
+  "ba360ab262beed15": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621001_001.wem",
+    "text": "괜찮아요, 멍 때리는 것도 중요한 일정 중 하나죠"
+  },
   "ba36c66d2e67f7f9": {
     "name": "弗利茨",
     "path": "VO_Galgame/Ver3_2/VO_32Fritz/GalGame_Chapter230_32Fritz_123000018_007.wem",
@@ -202279,6 +202379,11 @@
     "path": "VO_Galgame/Ver2_3/VO_Wise/GalGame_Chapter140_Wise_010_008.wem",
     "text": "멋져요, 사부님!"
   },
+  "bf36a8e8394c6079": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611005_001.wem",
+    "text": "왜 그런 눈으로 봐, 팔짱이라도 껴달라는 거야 뭐야?"
+  },
   "bf39e928a95f2c14": {
     "name": "铃",
     "path": "VO_Galgame/Ver3_0/VO_StudentBelle/GalGame_Chapter210_StudentBelle_121000240_025.wem",
@@ -207059,6 +207164,11 @@
     "path": "VO_Galgame/Ver2_2/VO_Belle/GalGame_Chapter130_Belle_100_002.wem",
     "text": "정말 특별한 대접 방식이네요…"
   },
+  "c3c5a31c7345dbe6": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621011_001.wem",
+    "text": "혼자서도 얌전히 구셔야 해요"
+  },
   "c3c9d10258f0cdc5": {
     "name": "叶瞬光",
     "path": "VO_Galgame/Ver2_5/VO_UnleashGuang/GalGame_Chapter160_YeShunguang_330_017.wem",
@@ -208928,6 +209038,11 @@
     "name": "比利",
     "path": "VO_Galgame/Ver2_8/VO_Billy/GalGame_Chapter190_Billy_819111004_002.wem",
     "text": "음……"
+  },
+  "c58022a75477bbba": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611006_001.wem",
+    "text": "돼, 됐거든, 누가 쳐다보면 어색하다고… 야, 듣고 있어?!"
   },
   "c581a334d1aedf23": {
     "name": "芮恩",
@@ -216843,6 +216958,11 @@
     "name": "琉音",
     "path": "VO_Accompany/Ver2_4/VO_Dialyn/Accompany_Dialyn_Eat_02.wem",
     "text": "음식 먹는 소리"
+  },
+  "ccf89c3c2eaf2627": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611003_001.wem",
+    "text": "요즘 공방 일 때문에 골치 아팠는데, 같이 바람 쐴 수 있어서 다행이야"
   },
   "ccf9aea0ea01a665": {
     "name": "铃",
@@ -231064,6 +231184,11 @@
     "path": "VO_Galgame/Ver3_2/VO_Roxy/GalGame_Chapter230_Roxy_123000014_025.wem",
     "text": "최대한 빨리 엘드레다 님께 보고드릴 아주 중요한 사안이 있어서요"
   },
+  "da472cb85cdc42fd": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611012_001.wem",
+    "text": "자, 동료를 내팽개쳐 둔 변명이 뭔지 얘기해 보실까? 이번엔 그냥 안 넘어갈 거야!"
+  },
   "da4a833b19f7e396": {
     "name": "艾尔妲",
     "path": "VO_Galgame/Ver3_4/VO_AdultSunbringer/GalGame_PartnerEldreda_AdultSunbringer_106000006_005.wem",
@@ -236144,6 +236269,11 @@
     "path": "VO_Galgame/Ver2_1/VO_Belle/GalGame_Chapter120_Belle_200_001.wem",
     "text": "다들 수고했어!"
   },
+  "def458347dd224e4": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621013_001.wem",
+    "text": "아가씨처럼 멋대로 돌아다니지 마세요"
+  },
   "def4751356f0bb81": {
     "name": "诺姆",
     "path": "VO_Galgame/Ver3_0/VO_Norma/GalGame_Chapter210_Norma_121000233_013.wem",
@@ -241139,6 +241269,11 @@
     "path": "VO_Galgame/Ver2_5/VO_UnleashYuan/GalGame_Chapter160_UnleashYuan_390_002.wem",
     "text": "……"
   },
+  "e391dcd5f28c06b7": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611010_001.wem",
+    "text": "흩어지기 싫으면, 소, 손이라도 잡든지…"
+  },
   "e394eca70593a0f7": {
     "name": "哲",
     "path": "VO_Level/Ver1_4/VO_BombWise/Level_Chapter5_MRL2_BombWise_001.wem",
@@ -242468,6 +242603,11 @@
     "name": "德蕾琪娜",
     "path": "VO_Galgame/Ver3_0/VO_DraykinaLittleSunbringer/GalGame_Chapter210_DraykinaLittleSunbringer_121000257_005.wem",
     "text": "이런~ 여긴 우리 넷밖에 없는데, 벨리나는 여전히 빈틈이 없네. 정말 귀엽지 않다니까! 좋아, 그럼 내가 말할게"
+  },
+  "e4f381abe1552254": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611008_001.wem",
+    "text": "응? 얘 어디 갔어? 설마 숨은 거야?"
   },
   "e4f387964fd89991": {
     "name": "哲",
@@ -246269,6 +246409,11 @@
     "path": "VO_Chessboard/VO_Fairy/Chessboard_Limbo_Intro2_Fairy_02.wem",
     "text": "화이트스타 학회의 <color=#FFAF2C>전방 보급 거점</color>에 도착했어요"
   },
+  "e880e207f293f23b": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621007_001.wem",
+    "text": "아가씨처럼 고집부리지 마세요"
+  },
   "e882aea1deeda619": {
     "name": "艾莲",
     "path": "VO_Ongoing/Ver2_3/VO_Ellen/Ongoing_ChapterEllen_131191024_Ellen_001.wem",
@@ -248923,6 +249068,11 @@
     "name": "愤怒的女声",
     "path": "VO_Ongoing/Ver2_5/VO_IndignantFemaleVoice/OngoingAntique_Antique_IndignantFemaleVoice_412500012_003.wem",
     "text": "설마 당신도 그 녀석들의 헛소리를 믿고, 재앙을 일으킨 게 그분이라고 생각하는 건가요!?"
+  },
+  "eb05f31a7b84d523": {
+    "name": "克拉蕾",
+    "path": "VO_Ongoing/Ver3_2/VO_Claret/OngoingMainCity_PartnerClaret_Claret_511611014_001.wem",
+    "text": "근처에 디저트 가게가 있는지 모르겠네… 보이면 꼭 알려주기다"
   },
   "eb06257188358a6c": {
     "name": "狛野真斗？",
@@ -269023,6 +269173,11 @@
     "name": "叶释渊",
     "path": "VO_Galgame/Ver2_5/VO_YeShiyuan/GalGame_Chapter160_YeShiyuan_720_007.wem",
     "text": "빛나야, 전에 네가 나에게 했던 말 기억해. 걱정 마, 이번엔… 나 자신이 행복할 수 있게 해줄 거야"
+  },
+  "fed7cab99c8ec2ef": {
+    "name": "洛克茜",
+    "path": "VO_Ongoing/Ver3_2/VO_Roxy/OngoingMainCity_PartnerRoxy_Roxy_511621003_001.wem",
+    "text": "아가씨가 벌인 문제를 처리하는 것보단, 당신과 함께 하는 게 역시 마음이 편하네요… 아가씨껜 비밀이에요"
   },
   "fed8ab6138a06712": {
     "name": "Fairy",
