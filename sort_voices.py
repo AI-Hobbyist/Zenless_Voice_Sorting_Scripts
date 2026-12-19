@@ -15,6 +15,7 @@ from multiprocessing import Pool
 from pathlib import Path
 
 import sorted_index
+from index_xlsx import read_voices
 from tqdm import tqdm
 
 logger = logging.getLogger(__name__)
@@ -386,12 +387,12 @@ def main():
         Pool(processes=args.jobs) as pool,
     ):
         for lang, folder in folders.items():
-            records = json.loads((ROOT / "Indexs" / f"{lang}.json").read_text("utf8"))
+            records = read_voices(ROOT / "Indexs" / f"{lang}.xlsx")
             try:
                 missing += export(
                     folder, output, records, pool, lang, Path(work), routes
                 )
-                sorted_index.record(output / lang, initial=True)
+                sorted_index.record(output / lang, initial=True, routes=routes)
             except Exception:
                 logger.exception("%s 整理失败", lang)
                 raise

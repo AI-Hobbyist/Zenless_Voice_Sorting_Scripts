@@ -5,3 +5,9 @@
 ### 独立整理命令 — COMPLETED
 main，sort_voices.py、sorted_index.py、README.md 和本记录。首次导出按语言补录新文件，手动 index 更新已有记录，classify 只在当前角色目录中移动成对文件。按阶段提交并推送至 origin/main，核验远端后继续 XLSX 迁移。
 PASS 中文实包测试副本导出 151 对，保留 0 条旧目录记录。实测首次写入、手动改目录、原包复用、同名冲突、语言隔离、FLAC/WAV 和缺少配对，Ruff 通过。测试目录未写入正式索引。日志见 Game_Voice_Index_Creator/Index_Creator/StarRail/3.1/refs/index-fields/commands/Zenless 下的 build.log 与 sort.log。原有未跟踪项不提交。
+
+### 正式语音索引与手动目录迁移 — COMPLETED
+
+main，bda8de0 的独立命令和生成器 e477c59 已发布并核验。本阶段提交推送 sort_voices.py、sorted_index.py、index_xlsx.py、requirements.txt、README.md、四语 Indexs 及新 Data/Sorted.xlsx，删除对应索引 JSON。音源索引和目录记录仅支持中文表头 XLSX。原先没有整理记录，发布的整理表仅带表头，首次成功导出后自动补录。
+PASS 全部 213010 条记录的键、name、path、text 及顺序一致，保留 41 条 3.4.0 之外的历史补录。包含整理表的体积从 52438808 字节减至 20063559 字节，缩小 61.74%。Windows 实包导出 151 对，已在测试副本验证按规则分目录、首次生成、人工更新、旧角色复用、重名冲突、WAV 和语言隔离。Ruff 和工作簿检查通过，测试记录未写入发布表。
+MANUAL/PENDING 四语本机 GPU 实包 ASR 抽查，中英规范化一致，日语、韩语各 1 条待听审，未自动更改字幕。记录见生成仓库 Index_Creator/ZenlessZeroZone/test_scripts/xlsx-acceptance。测试日志见同仓库 Index_Creator/StarRail/3.1/refs/index-fields/xlsx/Zenless 下的 build.log、sort.log、migration.log 和 verified.json。本阶段提交后核验 origin/main。原有未跟踪的 __pycache__ 保留。
