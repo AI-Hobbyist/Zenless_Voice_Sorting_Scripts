@@ -14,6 +14,7 @@ from functools import partial
 from multiprocessing import Pool
 from pathlib import Path
 
+import sorted_index
 from tqdm import tqdm
 
 logger = logging.getLogger(__name__)
@@ -222,7 +223,7 @@ def organize(key, text, target, temp):
     write_lab(key, text, target, temp)
 
 
-def export(folder, output, records, pool, lang, temp):
+def export(folder, output, records, pool, lang, temp, routes):
     logger.info("%s 扫描 %s，索引 %d 条", lang, folder, len(records))
     found = plan(folder, records, lang)
     missing = sorted(records.keys() - found.keys())
@@ -235,9 +236,10 @@ def export(folder, output, records, pool, lang, temp):
     for key in progress(sorted(found), desc=f"{lang} 核对输出", unit="条"):
         row = records[key]
         group = category(row["text"])
-        dest = output / lang / safe_name(row["name"]) / group
+        stem = sorted_index.routed_stem(safe_name(Path(row["path"]).stem), key, routes)
+        corrected = routes.get(stem + ".lab", "").replace("\\", "/").partition("/")[0]
+        dest = output / lang / safe_name(corrected or row["name"]) / group
         counts[group or "普通语音"] += 1
-        stem = safe_name(Path(row["path"]).stem)
         target = dest / (stem + ".wem")
         if target in used:
             target = dest / f"{stem}__{key}.wem"
@@ -296,7 +298,7 @@ def export(folder, output, records, pool, lang, temp):
 
 
 def language(value):
-    aliases = {"zh-cn": "Cn", "en-us": "En", "ja-jp": "Jp", "ko-kr": "Kr"}
+    aliases = {"chs": "Cn", "zh-cn": "Cn", "en-us": "En", "ja-jp": "Jp", "ko-kr": "Kr"}
     return aliases.get(value.lower(), value.capitalize())
 
 
@@ -327,10 +329,9 @@ def main():
         "--pck-dir",
         "--audio",
         type=Path,
-        required=True,
         help="PCK 所在目录、Full 目录或 Audio 根目录",
     )
-    parser.add_argument("--output", "-o", type=Path, required=True, help="输出目录")
+    parser.add_argument("--output", "-o", type=Path, help="PCK 导出目录")
     parser.add_argument(
         "--lang",
         nargs="+",
@@ -345,7 +346,21 @@ def main():
         default=os.cpu_count() or 1,
         help="并行进程数，默认使用 CPU 逻辑核心数",
     )
+    sorted_index.add_commands(parser, LANGUAGES, language)
     args = parser.parse_args()
+    if args.command:
+        folder = args.root.resolve() / args.lang
+        if not folder.is_dir():
+            parser.error(f"找不到对应的语言目录 {folder}")
+        if args.command == "index":
+            sorted_index.record(folder)
+        else:
+            sorted_index.classify(
+                folder, lambda lab: category(lab.read_text(encoding="utf-8-sig"))
+            )
+        return
+    if args.pck_dir is None or args.output is None:
+        parser.error("导出语音需要 --pck-dir 和 --output")
     if args.jobs < 1:
         parser.error("--jobs must be a positive integer")
     for tool in ("vgmstream-cli.exe", "ffmpeg.exe"):
@@ -363,6 +378,7 @@ def main():
     )
     print(f"日志 {log_path}", flush=True)
     logger.info("开始整理 语言=%s 进程=%d FLAC=12", list(folders), args.jobs)
+    routes = sorted_index.read_routes()
     missing = 0
     print(f"并行进程数 {args.jobs}，FLAC 压缩等级 12", flush=True)
     with (
@@ -372,7 +388,10 @@ def main():
         for lang, folder in folders.items():
             records = json.loads((ROOT / "Indexs" / f"{lang}.json").read_text("utf8"))
             try:
-                missing += export(folder, output, records, pool, lang, Path(work))
+                missing += export(
+                    folder, output, records, pool, lang, Path(work), routes
+                )
+                sorted_index.record(output / lang, initial=True)
             except Exception:
                 logger.exception("%s 整理失败", lang)
                 raise

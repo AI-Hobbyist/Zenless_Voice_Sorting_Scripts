@@ -31,6 +31,19 @@ python .\sort_voices.py --pck-dir "D:\Game" --lang Cn En Jp Kr -o "D:\ZZZ_Voices
 | `--output`、`-o` | 必填。不同游戏版本使用不同输出目录。 |
 | `--jobs`、`-j` | 正整数，默认为 Python 报告的逻辑 CPU 数，脚本不设上限。解码器和编码器也会占用系统资源。 |
 
+## 已导出文件的整理
+
+首次成功导出到每个语言目录后，脚本将新台本的实际相对目录补入 `Data/Sorted.json`，保留已有修正，并在该语言目录写入 `.sorted-indexed`。续跑不会重复记录。手动将 `？？？` 下的同名音频和 LAB 一起移到正确角色目录后，执行以下命令。`--root` 与导出时的 `--output` 相同，语言目录为 `Cn`。
+
+```powershell
+python .\sort_voices.py classify --root "D:\Voices" --lang Cn
+python .\sort_voices.py index --root "D:\Voices" --lang Cn
+```
+
+- `classify` 可单独执行，只对角色目录直属的 LAB 和同名 FLAC 或 WAV 分子目录。保留当前角色、已有子目录和文件内容。缺少唯一音频或目标已存在时报告并跳过。
+- `index` 可单独执行，递归扫描该语言的 LAB，把文件名和相对目录更新到整理索引，供后续导出复用。未扫描到的旧记录保留，同一文件名出现在多个目录时跳过并报告。
+- 两个子命令都只需根目录和一种语言，不读取 PCK，不转码。只改了角色且不需要分子目录时，直接运行 `index`。
+
 ## 输出规则
 
 - 普通台词写到 `输出目录/Cn/角色名/原文件名.flac` 和同名 `.lab`。取索引 `path` 的最后一段，只替换扩展名。例如 `…/772585910.wem` 导出为 `772585910.flac` 和 `772585910.lab`。同目录重名时，按索引 ID 升序保留第一条原名，后续追加 `__索引ID`。旧版按 ID 命名的输出不会自动迁移，建议另选空目录。
