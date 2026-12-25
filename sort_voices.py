@@ -355,7 +355,7 @@ def main():
         if not folder.is_dir():
             parser.error(f"找不到对应的语言目录 {folder}")
         if args.command == "index":
-            sorted_index.record(folder)
+            sorted_index.record(folder, args.lang)
         else:
             sorted_index.classify(
                 folder, lambda lab: category(lab.read_text(encoding="utf-8-sig"))
@@ -380,7 +380,6 @@ def main():
     )
     print(f"日志 {log_path}", flush=True)
     logger.info("开始整理 语言=%s 进程=%d FLAC=12", list(folders), args.jobs)
-    routes = sorted_index.read_routes()
     missing = 0
     print(f"并行进程数 {args.jobs}，FLAC 压缩等级 12", flush=True)
     with (
@@ -388,12 +387,13 @@ def main():
         Pool(processes=args.jobs) as pool,
     ):
         for lang, folder in folders.items():
+            routes = sorted_index.read_routes(lang)
             records = read_voices(ROOT / "Indexs" / f"{lang}.xlsx")
             try:
                 missing += export(
                     folder, output, records, pool, lang, Path(work), routes
                 )
-                sorted_index.record(output / lang, initial=True, routes=routes)
+                sorted_index.record(output / lang, lang, initial=True)
             except Exception:
                 logger.exception("%s 整理失败", lang)
                 raise
